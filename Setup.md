@@ -1,4 +1,4 @@
-Congratulations! You are the proud owner of one of the few BarryBoxes made. This guide helps you to setup your device. You'll need the following parts (some might be included).
+Congratulations! You are the proud owner of a BarryBox. This guide helps you to setup your device. You'll need the following parts (some might be included).
 
 * AUX cable
 * Speaker
