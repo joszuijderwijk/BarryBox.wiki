@@ -1,1 +1,1 @@
-This Wiki is intended for users of the BarryBox.
+This Wiki is intended for users of the BarryBox. This is the place you can find information on how to get the most out of your device.
