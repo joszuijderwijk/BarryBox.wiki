@@ -6,17 +6,14 @@ Both requests need to be authorized with an API-key. In the current implementati
 ### GET: status of a certain client
 This request tells you whether a client (i.e. username) is online or not. Example request:
 
-<pre><code>
-{
-  "client": "jos"
-}
-</code></pre>
+<code> GET https://iot.joszuijderwijk.nl/barrybox?client=jos</code>
 
 Example response (online):
 
 <pre><code>
 {
-  "status": 1
+  "status": 1,
+  "alias": "Berenhuis"
 }
 </code></pre>
 
