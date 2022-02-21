@@ -1,0 +1,1 @@
+This Wiki is intended for users of the BarryBox.
