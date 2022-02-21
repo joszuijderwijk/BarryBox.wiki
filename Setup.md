@@ -1,5 +1,3 @@
-# Setup
-
 Congratulations! You are the proud owner of one of the few BarryBoxes made. This guide helps you to setup your device. You'll need the following parts (some might be included).
 
 * AUX cable
